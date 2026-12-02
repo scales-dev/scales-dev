@@ -1,3 +1,18 @@
+$\color{#F0F8FF}{\textsf{Alice Blue}}$
+$\color{#FAEBD7}{\textsf{Antique White}}$
+$\color{#00FFFF}{\textsf{Aqua}}$
+$\color{#7FFFD4}{\textsf{Aquamarine}}$
+$\color{#F0FFFF}{\textsf{Azure}}$
+$\color{#F5F5DC}{\textsf{Beige}}$
+$\color{#FFE4C4}{\textsf{Bisque}}$
+$\color{#000000}{\textsf{Black}}$
+$\color{#FFEBCD}{\textsf{Blanched Almond}}$
+$\color{#0000FF}{\textsf{Blue}}$
+$\color{#8A2BE2}{\textsf{Blue Violet}}$
+$\color{#A52A2A}{\textsf{Brown}}$
+$\color{#DEB887}{\textsf{Burlywood}}$
+$\color{#5F9EA0}{\textsf{Cadet Blue}}$
+
 # Jack Scales
 Software developer since March 2020, mostly in Java, as you can tell by my public repositories.
 
